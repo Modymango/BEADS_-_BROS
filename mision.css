@@ -1,0 +1,262 @@
+/* --- General --- */
+body {
+  margin: 0;
+  font-family: "Comic Relief", system-ui;
+}
+
+
+
+/* --- NAVBAR --- */
+nav.navbar {
+  background-color: #88c0e7;
+  width: 100%;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(8px);
+}
+
+
+.navbar-brand span {
+  color: #000;
+  font-family: "DynaPuff", cursive;
+  font-size: 1.7rem;
+}
+
+.navbar-nav .nav-link {
+  font-family: "Dynapuff", sans-serif;
+  color: #1e3042;
+  font-size: 1.2rem;
+  margin-left: 1.5rem;
+  transition: color 0.3s, transform 0.2s;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #3498DB;
+  transform: scale(1.05);
+}
+
+.navbar-nav .nav-link.active {
+  color: #5DADE2;
+}
+
+/* --- BOTÓN ENTRAR --- */
+.btn-entrar {
+  font-family: "Courgette", cursive;
+  font-size: 2rem; /* antes 1.5rem */
+  padding: 1.3rem 4rem; /* más alto y más ancho */
+  border: 3px solid #5DADE2; /* borde un poco más grueso */
+  border-radius: 12px;
+  background-color: transparent;
+  color: black;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn-entrar:hover {
+  background-color: #3498DB;
+  color: white;
+  transform: scale(1.08); /* un poco más de efecto al pasar el mouse */
+}
+
+
+/* --- CARTAS --- */
+.carta {
+  border-radius: 20px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 85%; /* Hace la card más pequeña */
+  margin: 0 auto; /* Centra la card dentro de la columna */
+}
+
+.carta:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* --- Imagen de las cartas --- */
+
+/* --- Ajuste responsivo --- */
+@media (max-width: 768px) {
+  .carta {
+    width: 95%;
+  }
+}
+
+
+.card-title {
+  font-family: "Courgette", cursive;
+  font-size: 30px;
+  color: #000;
+}
+
+.card-text {
+  font-family: "Arimo", system-ui;
+  font-size: 17px;
+  font-weight: bold;
+  color: #2c2c2c;
+}
+
+.card-img-top{
+    width: 100%;
+  height: 200px;
+  object-fit: contain;
+  background-color: #f8f8f8;
+}
+
+.btn-custom {
+  text-decoration: none;
+  font-family: "Arimo", cursive;
+  font-size: 1.2rem;
+  padding: 0.5rem 1.5rem;
+  border: 2px solid rgb(139, 139, 139);
+  border-radius: 8px;
+  background-color: transparent;
+  color: #3498DB;
+  transition: all 0.3s ease;
+}
+
+.btn-custom:hover {
+  background-color: #5DADE2;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* --- NOSOTROS --- */
+.img-nosotros {
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  max-width: 90%;
+}
+
+.texto-nosotros {
+  font-family: "Comic Relief", system-ui;
+  font-size: 1.2rem;
+}
+
+.separador {
+  border-top: 1px solid black;
+  margin: 3rem auto;
+  width: 100%; /* más estrecho que el contenedor */
+ 
+}
+
+.liquid {
+    background: linear-gradient(#3498DB) no-repeat calc(200% - var(--p, 0%)) 100% / 200% var(--p, 0.2em);
+    transition: 0.3s var(--t, 0s),
+        background-position 0.3s calc(0.3s - var(--t, 0s));
+    color: #000;
+}
+
+.liquid:hover {
+    --p: 100%;
+    --t: 0.3s;
+    color: #000000;
+}
+
+.liquid:active {
+    --p: 0%;
+    --t: 0s;
+    color: #000000;
+}
+
+
+.productos {
+  background-color: #f0f6ff; /* azul pastel claro */
+}
+
+.card {
+  border-radius: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-color: #ffffff;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card-title {
+  color: #3d5a80;
+  font-family: 'Arimo', sans-serif;
+  font-weight: 600;
+}
+
+.card-text {
+  color: #5b6770;
+  font-size: 0.95rem;
+  font-family: 'Open Sans', sans-serif;
+}
+
+.img-nosotros {
+  border-radius: 20px 20px 0 0;
+  height: 400px;
+  object-fit: cover;
+}
+
+.titulo-seccion {
+  font-family: "DynaPuff", sans-serif;
+  color: #1e3d59; /* Azul profundo */
+  margin-bottom: 2rem;
+}
+
+.texto-nosotros {
+  font-family: "Open Sans", sans-serif;
+  color: #000000;
+  font-size: 1.3rem;
+  line-height: 1.6;
+}
+
+.img-fluid {
+  background-color: #e8f0f7; /* azul pastel */
+  padding: 10px;
+}
+
+.row .col-md-4:hover {
+  transform: translateY(-5px);
+  transition: all 0.3s ease;
+}
+
+/* Footer */
+
+.footer {
+  background-color: #88c0e7;
+  color: #2C3E50; /* Azul oscuro para contraste */
+  font-family: "Courgette", cursive;
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.footer h5 {
+  font-weight: 600;
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.footer p {
+  font-family: "Courgette", sans-serif;
+  font-size: 1.2rem;
+  margin: 0;
+  letter-spacing: 0.3px;
+}
+
+/* --- footer pegado al fondo (solución rápida) --- */
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* hacemos que todos los .container-fluid crezcan y mantengan estructura column */
+.container-fluid {
+  display: flex;
+  flex-direction: column;
+  flex: 1 0 auto; /* permite que el contenedor crezca */
+}
+
+/* main ahora ocupa el espacio restante */
+main {
+  flex: 1 0 auto;
+}
